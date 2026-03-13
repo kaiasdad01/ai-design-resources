@@ -1,2 +1,2 @@
-# ai-design-resources
-repo for good UX / design resources I find
+# ai-building-resources
+repo for good tools, agent platforms, planning tools, learning resources, etc. 
